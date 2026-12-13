@@ -1,6 +1,6 @@
 # Privacy Notice
 
-BackNine Insurance and Financial Services, Inc. ("BackNine," "we," "us") provides this notice for information collected through https://back9ins.com and for the BackNine plugin connection between ChatGPT and your BOSS account. The website practices below continue to apply to the website. The plugin section explains the additional processing involved when you connect and use BackNine in ChatGPT.
+BackNine Insurance and Financial Services, Inc. ("BackNine," "we," "us") provides this notice for information collected through https://back9ins.com and two BackNine plugins for ChatGPT. The BackNine BOSS plugin uses an authorized BOSS connection. BackNine Quote & Apply in ChatGPT provides public estimates and can start or update an application without a BOSS login. Each plugin’s data practices are described below.
 
 ## Website information
 
@@ -38,7 +38,7 @@ While we use encryption to protect sensitive information transmitted online, we 
 If you feel that we are not abiding by this privacy policy, you should contact us immediately via telephone at (800) 790-1951 or via email at privacy@back9ins.com.
 
 
-## BackNine plugin for ChatGPT
+## BackNine BOSS plugin for ChatGPT
 
 ### Connecting your account
 
@@ -93,8 +93,24 @@ For information already held in ChatGPT, use ChatGPT's account and data controls
 
 The connection uses HTTPS, OAuth authorization with PKCE, scoped account permissions, token hashing, and access checks. Sensitive authentication parameters are filtered from application parameter logs. These safeguards reduce risk but do not guarantee that all free-text content is safe to disclose. Keep credentials out of prompts and use BOSS directly for sensitive information.
 
+## BackNine Quote & Apply in ChatGPT
+
+BackNine Insurance and Financial Services, Inc. operates BackNine Quote & Apply in ChatGPT. This U.S. plugin provides illustrative life insurance estimates from participating insurers and can start or update an application at your direction. You can use the plugin without signing into BackNine.
+
+**Information we receive and why.** When you request an estimate, ChatGPT sends the scenario inputs needed for the product you selected. These can include your state, birthdate, rating gender, coverage amount, term, payment frequency, and applicable financial choices. BackNine uses the information to obtain illustrative prices. The estimates use a fixed example profile. Keep health information, smoking or substance history, medical records, government identifiers, payment details, and passwords out of chat. Enter actual health information on Quote & Apply if you choose to continue.
+
+If you select an estimate and expressly confirm that you want to start an application, BackNine saves an application record and its selected example and sends a private link back to ChatGPT for you to open. If you confirm a supported change, BackNine processes the name, email address, phone number, birthdate, or rating gender you ask to update, as applicable. ChatGPT and BackNine also exchange limited-use identifiers to select an estimate or resume an application. Treat your continuation link as private. Completing an application and signing take place on Quote & Apply.
+
+**Who receives information.** Participating insurers and their quotation services may receive the scenario information they need to calculate illustrative prices. BackNine’s service providers process information to operate and secure the service, and authorized BackNine personnel may access information for operations, support, or security. OpenAI receives the tool results needed to respond in ChatGPT, including returned estimates or the private application link when applicable. OpenAI’s handling of those results and your conversation is governed by its own privacy policy and your ChatGPT account settings. The insurer receives application information through the Quote & Apply and carrier process when you choose to complete and submit your application. [OpenAI privacy policy](https://openai.com/policies/privacy-policy/)
+
+**How long information is kept.** If you request an estimate, BackNine caches quote responses and associated scenario information for up to 24 hours. You can select an estimate in ChatGPT for 30 minutes. In-chat application access tokens also expire after 30 minutes and can be renewed. If you start an application, BackNine saves the application, including any confirmed edits and quote history, as an application record. These records, including incomplete applications, have no fixed automatic deletion date. You can request deletion, subject to any applicable retention obligations.
+
+Our production application and security logs record operational details such as request time, IP address, request path, and status. Fairway filters public v2 request fields from its application and audit logs. The production application and security log groups are configured for 2,192 days (approximately six years). Separate load balancer access logs have no configured automatic expiration. Automated production application database backups are configured for seven days, and automated quote-cache snapshots for one day. An expired link or token does not delete stored records, backups, or copies held by OpenAI.
+
+**Your choices.** You can stop before creating an application, remove the plugin, and manage your conversation through ChatGPT’s data controls. To request access, correction, or deletion of information held by BackNine, email privacy@back9ins.com or call (800) 790-1951. We may need to verify your identity and your authority over the record. Retention obligations can limit deletion. Use OpenAI’s controls or contact OpenAI about information it holds.
+
 ## Contact and changes
 
 For questions about this notice or the BackNine plugin, contact privacy@back9ins.com or (800) 790-1951. Updates to this notice will be published at this URL.
 
-Last updated: October 7, 2026.
+Last updated: December 13, 2026.
